@@ -12,11 +12,15 @@ the content. See `AGENTS.md` for the machine contract and the canonical skill in
 
 ## Install
 
+From PyPI:
+
 ```sh
 uv tool install adr-cli
 ```
 
-Or run without installing: `uvx adr-cli --help`.
+Or run without installing: `uvx adr-cli --help`. A tag of the form `vX.Y.Z`
+runs the release workflow, which builds the sdist/wheel and publishes them to
+PyPI through trusted publishing (no API token in the repository).
 
 ## Use
 
