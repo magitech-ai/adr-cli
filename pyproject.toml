@@ -8,6 +8,11 @@ license = "MIT"
 license-files = ["LICENSE"]
 dependencies = []
 
+[project.urls]
+Homepage = "https://github.com/magitech-ai/adr-cli"
+Repository = "https://github.com/magitech-ai/adr-cli"
+Issues = "https://github.com/magitech-ai/adr-cli/issues"
+
 [project.scripts]
 adr-cli = "adr_cli.cli:main"
 
